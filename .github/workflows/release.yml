@@ -1,9 +1,8 @@
 name: Build and publish release
 
+# Releases are built and uploaded by hand (Python 5.x and Rust 6.x installers), so a pushed tag must not start a CI build that overwrites them.
 on:
-  push:
-    tags:
-      - "v*"
+  workflow_dispatch:
 
 permissions:
   contents: write
