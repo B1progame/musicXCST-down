@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 
 import webview
 from . import __version__
-from .backend.app_updater import check_for_update, download_and_launch_update, update_event
+from .backend.app_updater import check_for_update, download_and_launch_update, update_event, version_label
 from .backend.ytdlp_runtime import activate_ytdlp_override, youtube_support_status
 
 activate_ytdlp_override()
@@ -267,7 +267,7 @@ class Api:
                     return
                 if not release["installer_url"]:
                     raise RuntimeError(f"GitHub release {release['version']} has no Windows installer asset.")
-                self._emit({"type": "app_update", "running": True, "status": f"Downloading version {release['version']}..."})
+                self._emit({"type": "app_update", "running": True, "status": f"Downloading version {version_label(release['version'])}..."})
                 def report(update: dict) -> None:
                     self._emit({"type": "app_update", "running": True, **update})
                     if update.get("status"):
@@ -305,7 +305,7 @@ class Api:
                     "ok": True,
                     **update_event(__version__, release),
                     "status": (
-                        f"Update available: {release['version']}"
+                        f"Update available: {version_label(release['version'])}"
                         if release["update_available"]
                         else f"The app is up to date ({__version__})."
                     ),

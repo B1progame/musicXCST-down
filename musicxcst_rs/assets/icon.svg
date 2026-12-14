@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MusicXCST Downloader">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3b41"/>
+      <stop offset="1" stop-color="#1a1b1e"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ff6b5e"/>
+      <stop offset="1" stop-color="#ff2d55"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff3b4f" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff3b4f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#tile)"/>
+  <rect x="9" y="9" width="238" height="238" rx="57" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="2"/>
+  <circle cx="136" cy="128" r="104" fill="url(#halo)"/>
+  <path d="M96 66 L198 128 L96 190 Z" fill="url(#red)" stroke="url(#red)" stroke-width="20" stroke-linejoin="round"/>
+  <g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M122 100 V141"/>
+    <path d="M102 122 L122 142 L142 122"/>
+    <path d="M102 160 H142"/>
+  </g>
+</svg>

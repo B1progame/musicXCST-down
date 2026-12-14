@@ -1,3 +1,10 @@
+# MusicXCST Downloader 5.2.0
+
+## 5.2.0
+
+- Final Python release. Its Update App button now installs the new Rust edition (6.0.0 and later) with the same settings and history.
+- The update notice names the Rust edition so it is clear what is being installed.
+
 # MusicXCST Downloader 5.1.1
 
 ## 5.1.1

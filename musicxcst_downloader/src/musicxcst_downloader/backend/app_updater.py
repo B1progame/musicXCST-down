@@ -27,6 +27,11 @@ def _version_tuple(value: str) -> tuple[int, ...]:
     return tuple(result or [0])
 
 
+def version_label(version: str) -> str:
+    """Name the new native edition so users know what the update installs (6.x and later is the Rust app)."""
+    return f"{version} (new Rust edition: faster, same settings and history)" if _version_tuple(version)[0] >= 6 else version
+
+
 def _github_token() -> str:
     gh = _github_cli()
     if not gh:

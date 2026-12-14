@@ -1,21 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MusicXCST Downloader icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MusicXCST Downloader">
   <defs>
-    <linearGradient id="bg" x1="32" y1="20" x2="226" y2="238" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#1a202b"/>
-      <stop offset="1" stop-color="#05070b"/>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3b41"/>
+      <stop offset="1" stop-color="#1a1b1e"/>
     </linearGradient>
-    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feColorMatrix in="blur" values="1 0 0 0 1 0 1 0 0 .25 0 0 1 0 .28 0 0 0 .75 0"/>
-      <feBlend in="SourceGraphic"/>
-    </filter>
+    <linearGradient id="red" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ff6b5e"/>
+      <stop offset="1" stop-color="#ff2d55"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff3b4f" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff3b4f" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="256" height="256" rx="34" fill="url(#bg)"/>
-  <rect x="14" y="14" width="228" height="228" rx="26" fill="none" stroke="#56f0ff" stroke-opacity=".18" stroke-width="2"/>
-  <path d="M77 62c0-10 11-16 20-11l83 48c9 5 9 18 0 23l-83 48c-9 5-20-1-20-11V62Z" fill="#ff3d43" filter="url(#glow)"/>
-  <path d="M132 75v70" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
-  <path d="M98 119l34 34 34-34" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M87 183h86" stroke="#56f0ff" stroke-width="10" stroke-linecap="round"/>
-  <text x="128" y="221" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#f7f8fb" letter-spacing="2">XCST</text>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#tile)"/>
+  <rect x="9" y="9" width="238" height="238" rx="57" fill="none" stroke="#fff" stroke-opacity=".10" stroke-width="2"/>
+  <circle cx="136" cy="128" r="104" fill="url(#halo)"/>
+  <path d="M96 66 L198 128 L96 190 Z" fill="url(#red)" stroke="url(#red)" stroke-width="20" stroke-linejoin="round"/>
+  <g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M122 100 V141"/>
+    <path d="M102 122 L122 142 L142 122"/>
+    <path d="M102 160 H142"/>
+  </g>
 </svg>
-
