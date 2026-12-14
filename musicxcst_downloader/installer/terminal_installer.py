@@ -85,6 +85,14 @@ def _copy_with_progress(source: Path, target: Path, log: Log) -> None:
             last_percent = percent
 
 
+def _remove_stale_runtime(app_root: Path, target: Path, log: Log) -> None:
+    """Drop the old Python runtime folder when the new payload (the Rust edition) does not use it."""
+    stale = target / "_internal"
+    if stale.is_dir() and not (app_root / "_internal").exists():
+        log("Removing the old Python runtime...")
+        shutil.rmtree(stale, ignore_errors=True)
+
+
 def install_payload(payload: Path, target: Path, log: Log = print) -> Path:
     """Install the staged app without touching %APPDATA% settings or history."""
     payload = Path(payload).resolve()
@@ -96,6 +104,7 @@ def install_payload(payload: Path, target: Path, log: Log = print) -> Path:
         staging = Path(temp_dir)
         app_root = _safe_extract(payload, staging, log)
         log(f"Installing to {target}")
+        _remove_stale_runtime(app_root, target, log)
         _copy_with_progress(app_root, target, log)
     log("Application files installed.")
     return target

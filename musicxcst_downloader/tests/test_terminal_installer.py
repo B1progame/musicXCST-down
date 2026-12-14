@@ -48,3 +48,19 @@ def test_installer_progress_parser_ignores_install_destination_text():
     installer = load_installer_module()
     assert installer.progress_from_log("Installing to C:\\Users\\test\\MusicXCST Downloader") == 4
     assert installer.progress_from_log("Installing [#####-----] 50%") == 50
+
+
+def test_install_removes_old_python_runtime_when_new_payload_has_none(tmp_path: Path):
+    installer = load_installer_module()
+    payload = tmp_path / "payload.zip"
+    with zipfile.ZipFile(payload, "w") as archive:
+        archive.writestr("MusicXCST Downloader/MusicXCST Downloader.exe", b"rust app")
+
+    target = tmp_path / "Programs" / "MusicXCST Downloader"
+    (target / "_internal").mkdir(parents=True)
+    (target / "_internal" / "python312.dll").write_bytes(b"old")
+
+    installer.install_payload(payload, target, log=lambda _: None)
+
+    assert (target / "MusicXCST Downloader.exe").read_bytes() == b"rust app"
+    assert not (target / "_internal").exists()

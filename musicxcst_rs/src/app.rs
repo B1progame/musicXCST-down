@@ -246,6 +246,7 @@ impl App {
         let mut app = app;
         #[cfg(debug_assertions)]
         app.apply_demo();
+        tools::remove_python_leftovers();
         app.refresh_tools();
         app.check_updates_in_background();
         app.load_cjk_fonts();

@@ -167,6 +167,20 @@ pub fn http_client() -> Result<reqwest::blocking::Client, String> {
         .map_err(|e| e.to_string())
 }
 
+/// After an update from the Python edition, the old `_internal` runtime folder sits next to the exe.
+/// The Rust app does not use it, so remove it. Only runs from the installed exe, never a dev build.
+pub fn remove_python_leftovers() {
+    let Ok(exe) = std::env::current_exe() else { return };
+    let installed = exe.file_name().map(|n| n.to_string_lossy().eq_ignore_ascii_case("MusicXCST Downloader.exe")).unwrap_or(false);
+    let Some(dir) = exe.parent() else { return };
+    let stale = dir.join("_internal");
+    if installed && stale.is_dir() {
+        std::thread::spawn(move || {
+            let _ = std::fs::remove_dir_all(stale);
+        });
+    }
+}
+
 pub fn human_bytes(bytes: u64) -> String {
     let b = bytes as f64;
     if b >= 1_073_741_824.0 {
