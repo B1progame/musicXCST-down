@@ -53,6 +53,7 @@ pub struct Settings {
     pub browser_cookie_source: String,
     pub cookie_file_path: String,
     pub rainbow_accent: bool,
+    pub auto_update_ytdlp: bool,
     pub settings_version: u32,
 }
 
@@ -78,6 +79,7 @@ impl Default for Settings {
             browser_cookie_source: "auto".into(),
             cookie_file_path: String::new(),
             rainbow_accent: false,
+            auto_update_ytdlp: true,
             settings_version: 4,
         }
     }

@@ -518,6 +518,12 @@ impl App {
                     Ok(v) => {
                         self.ytdlp_latest = Some(v);
                         self.ytdlp_check_error = None;
+                        // Only the app's own copy is updated automatically; a yt-dlp from PATH is left alone.
+                        let managed = self.tools.ytdlp.as_ref().map(|p| p.starts_with(settings::app_data_dir())).unwrap_or(false);
+                        if self.settings.auto_update_ytdlp && managed && self.ytdlp_outdated() && self.installing.is_none() && !self.dl.running && !self.analyzing {
+                            self.toast("Updating yt-dlp in the background", ToastKind::Info);
+                            self.install_tool(Tool::Ytdlp);
+                        }
                     }
                     Err(e) => self.ytdlp_check_error = Some(e),
                 },

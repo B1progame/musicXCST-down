@@ -717,6 +717,9 @@ impl App {
             Self::setting_row(ui, "Warn for long media", "Shows a badge when a link is longer than this.", |ui| {
                 ui.add(egui::DragValue::new(&mut self.settings.max_duration_warning_minutes).range(1..=1440).suffix(" min"));
             });
+            Self::setting_row(ui, "Keep yt-dlp up to date", "Installs new yt-dlp versions in the background at startup. YouTube changes often.", |ui| {
+                fx::toggle(ui, pal, &mut self.settings.auto_update_ytdlp);
+            });
             Self::setting_row(ui, "Log detail", "How much the log file in the data folder records.", |ui| {
                 let levels = ["DEBUG", "INFO", "WARNING", "ERROR"];
                 let cur = levels.iter().position(|l| *l == self.settings.logging_level.to_uppercase()).unwrap_or(1);
