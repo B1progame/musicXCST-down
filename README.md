@@ -1,6 +1,6 @@
 # MusicXCST Downloader
 
-Private Windows desktop downloader app by **B1progame**.
+Windows desktop downloader app by **B1progame**.
 
 MusicXCST Downloader is a standalone app built with Python, pywebview, yt-dlp, and FFmpeg. It is not the Minecraft mod and is not bundled into any Minecraft mod jar.
 
@@ -35,4 +35,4 @@ musicxcst_downloader\dist\MusicXCST Downloader\
 
 ## License
 
-This project uses a private-use license. See [LICENSE](LICENSE).
+Free for personal, non-commercial use. No warranty. You are responsible for what you download. Not affiliated with YouTube, Google or any other website. See [LICENSE](LICENSE) and the [third-party notices](musicxcst_downloader/THIRD_PARTY_NOTICES.md).

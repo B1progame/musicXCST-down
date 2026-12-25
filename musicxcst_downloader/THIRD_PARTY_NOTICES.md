@@ -9,3 +9,7 @@ MusicXCST Downloader uses the following third-party tools and libraries:
 - Inno Setup: optional Windows installer packaging.
 
 This app does not bundle FFmpeg by default. The optional managed FFmpeg button downloads `ffmpeg-release-essentials.zip` from `https://www.gyan.dev/ffmpeg/builds/`, extracts only `ffmpeg.exe` and `ffprobe.exe`, and stores them under the app data folder at `MusicXCST Downloader\ffmpeg`. The Inno installer removes that managed FFmpeg folder when the app is uninstalled.
+
+## Rust version (6.x)
+
+Built with these libraries, each under its own license: eframe/egui, raw-window-handle, reqwest, rustls, serde, serde_json, image, zip, rfd, chrono, wry, sha2 and winresource. It uses the Microsoft Edge WebView2 Runtime for the built-in browser.

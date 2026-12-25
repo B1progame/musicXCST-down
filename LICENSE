@@ -1,38 +1,50 @@
-MusicXCST Downloader Private Use License
+MusicXCST Downloader License
 
-Copyright (c) 2026 B1progame
+Copyright (c) 2026 B1progame. All rights reserved except as stated below.
 
-This software is provided as a private desktop utility by B1progame.
+By downloading, installing or using MusicXCST Downloader (the "Software") you
+accept these terms. If you do not accept them, do not use the Software.
 
-Permission is granted to B1progame and people who receive this software directly
-from B1progame to install, run, and use MusicXCST Downloader for personal,
-private, non-commercial use, subject to the terms below.
+1. What you may do
+- Download, install and use the Software free of charge for personal,
+  non-commercial purposes.
+- Read the source code and change your own copy for your own use.
+- Share a link to the official GitHub repository or its releases.
 
-You may:
-- Use the software privately.
-- Share unmodified copies with friends or trusted private recipients.
-- Modify the software for your own private use.
+2. What you may not do
+- Sell, rent or sublicense the Software, or use it commercially.
+- Redistribute the Software or modified versions without written permission.
+- Remove this license, legal notices or third-party notices.
+- Use the Software to infringe copyright or other rights, to get around DRM,
+  paywalls, logins, age or region restrictions or other protections, or against
+  the terms of service of a website.
 
-You may not:
-- Sell, rent, sublicense, or commercially distribute the software.
-- Publish the software or modified versions as a public project without written
-  permission from B1progame.
-- Use the software to bypass DRM, paywalls, logins, private content,
-  age restrictions, geo-blocks, or platform protections.
-- Use cookies, browser profile extraction, account tokens, or credential import
-  to access content through this software.
-- Remove legal notices, author attribution, third-party notices, or this license.
+3. Your responsibility
+You alone decide what you download and you alone are responsible for it. Only
+download content that you own, that you have permission to download, or that the
+law lets you download. You must follow the laws of your country and the terms of
+the websites you use. The Software does not give you any right to any content.
 
-This software is provided "as is", without warranty of any kind, express or
-implied, including but not limited to warranties of merchantability, fitness for
-a particular purpose, and non-infringement. In no event shall B1progame be
-liable for any claim, damages, or other liability arising from the software or
-its use.
+4. No connection to other companies
+The Software is an independent project. It is not affiliated with, endorsed by
+or sponsored by YouTube, Google, Mojang, Microsoft or any other website, company
+or rights holder. Their names and trademarks belong to their owners.
 
-Users are solely responsible for what they download with this software. B1progame
-and MusicXCST Downloader do not carry any responsibility for downloads of music
-or audio that the user does not own, does not have permission to use, or is not
-legally allowed to download.
+5. No warranty
+The Software is provided "as is" and "as available", without warranty of any
+kind, express or implied, including fitness for a particular purpose,
+merchantability and non-infringement. It may contain errors or stop working.
 
-Third-party libraries and tools used by this project remain governed by their
-own licenses. See THIRD_PARTY_NOTICES.md for more information.
+6. Limit of liability
+As far as the law allows, B1progame is not liable for any claim, damage, loss of
+data, legal cost or other liability that comes from the Software or its use,
+including content that users download with it. Nothing in this license excludes
+liability that cannot be excluded by law, for example for intent, gross
+negligence, or injury to life, body or health.
+
+7. Third-party software
+Third-party libraries and tools stay under their own licenses. See
+THIRD_PARTY_NOTICES.md.
+
+8. End of permission
+The permission in this license ends if you break these terms.

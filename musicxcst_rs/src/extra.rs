@@ -193,11 +193,11 @@ impl App {
                 ui.vertical(|ui| {
                     ui.add_space(6.0);
                     ui.label(fx::heading("MusicXCST Downloader", 22.0, TEXT));
-                    ui.label(RichText::new(format!("Version {VERSION}  ·  by B1progame  ·  MIT License")).color(MUTED));
+                    ui.label(RichText::new(format!("Version {VERSION}  ·  by B1progame  ·  Free for personal use")).color(MUTED));
                     ui.horizontal(|ui| {
                         fx::badge(ui, "Standalone app", pal.a);
                         fx::badge(ui, "No telemetry", GOOD);
-                        fx::badge(ui, "Private use", fx::WARN);
+                        fx::badge(ui, "Personal use", fx::WARN);
                     });
                 });
             });
